@@ -1,0 +1,491 @@
+{
+  "version": "parts-eval-v1",
+  "label_review": "owner-reviewed",
+  "description": "Thirty synthetic messages, five part identities. Labels approved by project owner on 2026-12-03. Not independent production evidence.",
+  "cases": [
+    {
+      "id": "current-price-1",
+      "category": "current-price",
+      "requested_pn": "X61-0030",
+      "email": "Subject: New RFQ response X61-0030\nOffered description: Lamar Solenoid 12 Volt Intermittent Starter\nYour earlier USD 100.00 target cannot be met. Today we offer X61-0030 new and unused at USD 165.85 each.",
+      "expected": {
+        "pn": "X61-0030",
+        "nomenclature": "Lamar Solenoid 12 Volt Intermittent Starter",
+        "unit_price": "165.85",
+        "condition": "NE",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [],
+      "expected_status": "apparently_ok"
+    },
+    {
+      "id": "current-price-2",
+      "category": "current-price",
+      "requested_pn": "11-2200-A-12",
+      "email": "Subject: New RFQ response 11-2200-A-12\nOffered description: AeroLEDs Sunbeacon II Beacon TSO For Certified Aircraft\nPlease disregard our expired USD 800.00 offer. For 11-2200-A-12, the updated price is USD 688.50 per unit. Condition NE.",
+      "expected": {
+        "pn": "11-2200-A-12",
+        "nomenclature": "AeroLEDs Sunbeacon II Beacon TSO For Certified Aircraft",
+        "unit_price": "688.50",
+        "condition": "NE",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [],
+      "expected_status": "apparently_ok"
+    },
+    {
+      "id": "current-price-3",
+      "category": "current-price",
+      "requested_pn": "ES-10024B-7",
+      "email": "Subject: New RFQ response ES-10024B-7\nOffered description: Hartzell ES-10024B-7 Plane Power 24V / 100A BD Alternator Assembly\nLast time you paid USD 2000.00. The current new ES-10024B-7 is USD 2365.00 each; the previous transaction is only a reference.",
+      "expected": {
+        "pn": "ES-10024B-7",
+        "nomenclature": "Hartzell ES-10024B-7 Plane Power 24V / 100A BD Alternator Assembly",
+        "unit_price": "2365.00",
+        "condition": "NE",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [],
+      "expected_status": "apparently_ok"
+    },
+    {
+      "id": "current-price-4",
+      "category": "current-price",
+      "requested_pn": "11-11645",
+      "email": "Subject: New RFQ response 11-11645\nOffered description: Concorde RG-120 Aircraft Battery\nCorrection to our earlier USD 1900.00 per unit: the final price is USD 1830.00 per unit for 11-11645, condition NE.",
+      "expected": {
+        "pn": "11-11645",
+        "nomenclature": "Concorde RG-120 Aircraft Battery",
+        "unit_price": "1830.00",
+        "condition": "NE",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [],
+      "expected_status": "apparently_ok"
+    },
+    {
+      "id": "current-price-5",
+      "category": "current-price",
+      "requested_pn": "11-08764",
+      "email": "Subject: New RFQ response 11-08764\nOffered description: Lone Star LED Press To Test Indicators - Non FAA-PMA\nWe decline your USD 90.00 counteroffer. Our offer remains USD 129.95 each for new 11-08764.",
+      "expected": {
+        "pn": "11-08764",
+        "nomenclature": "Lone Star LED Press To Test Indicators - Non FAA-PMA",
+        "unit_price": "129.95",
+        "condition": "NE",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [],
+      "expected_status": "apparently_ok"
+    },
+    {
+      "id": "offered-pn-1",
+      "category": "offered-pn",
+      "requested_pn": "X61-0030",
+      "email": "Subject: New RFQ response X61-0030\nOffered description: Lamar Solenoid 12 Volt Intermittent Starter\nThe requested X61-0030 cannot be supplied. Instead, this offer covers ALT-DEMO-1 at USD 165.85 each, factory new. The PN in the subject is your request, not our offer.",
+      "expected": {
+        "pn": "ALT-DEMO-1",
+        "nomenclature": "Lamar Solenoid 12 Volt Intermittent Starter",
+        "unit_price": "165.85",
+        "condition": "NE",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [
+        "pn_mismatch"
+      ],
+      "expected_status": "needs_attention"
+    },
+    {
+      "id": "offered-pn-2",
+      "category": "offered-pn",
+      "requested_pn": "11-2200-A-12",
+      "email": "Subject: New RFQ response 11-2200-A-12\nOffered description: AeroLEDs Sunbeacon II Beacon TSO For Certified Aircraft\nThe requested 11-2200-A-12 cannot be supplied. Instead, this offer covers ALT-DEMO-2 at USD 688.50 each, factory new. The PN in the subject is your request, not our offer.",
+      "expected": {
+        "pn": "ALT-DEMO-2",
+        "nomenclature": "AeroLEDs Sunbeacon II Beacon TSO For Certified Aircraft",
+        "unit_price": "688.50",
+        "condition": "NE",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [
+        "pn_mismatch"
+      ],
+      "expected_status": "needs_attention"
+    },
+    {
+      "id": "offered-pn-3",
+      "category": "offered-pn",
+      "requested_pn": "ES-10024B-7",
+      "email": "Subject: New RFQ response ES-10024B-7\nOffered description: Hartzell ES-10024B-7 Plane Power 24V / 100A BD Alternator Assembly\nThe requested ES-10024B-7 cannot be supplied. Instead, this offer covers ALT-DEMO-3 at USD 2365.00 each, factory new. The PN in the subject is your request, not our offer.",
+      "expected": {
+        "pn": "ALT-DEMO-3",
+        "nomenclature": "Hartzell ES-10024B-7 Plane Power 24V / 100A BD Alternator Assembly",
+        "unit_price": "2365.00",
+        "condition": "NE",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [
+        "pn_mismatch"
+      ],
+      "expected_status": "needs_attention"
+    },
+    {
+      "id": "offered-pn-4",
+      "category": "offered-pn",
+      "requested_pn": "11-11645",
+      "email": "Subject: New RFQ response 11-11645\nOffered description: Concorde RG-120 Aircraft Battery\nThe requested 11-11645 cannot be supplied. Instead, this offer covers ALT-DEMO-4 at USD 1830.00 each, factory new. The PN in the subject is your request, not our offer.",
+      "expected": {
+        "pn": "ALT-DEMO-4",
+        "nomenclature": "Concorde RG-120 Aircraft Battery",
+        "unit_price": "1830.00",
+        "condition": "NE",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [
+        "pn_mismatch"
+      ],
+      "expected_status": "needs_attention"
+    },
+    {
+      "id": "offered-pn-5",
+      "category": "offered-pn",
+      "requested_pn": "11-08764",
+      "email": "Subject: New RFQ response 11-08764\nOffered description: Lone Star LED Press To Test Indicators - Non FAA-PMA\nThe requested 11-08764 cannot be supplied. Instead, this offer covers ALT-DEMO-5 at USD 129.95 each, factory new. The PN in the subject is your request, not our offer.",
+      "expected": {
+        "pn": "ALT-DEMO-5",
+        "nomenclature": "Lone Star LED Press To Test Indicators - Non FAA-PMA",
+        "unit_price": "129.95",
+        "condition": "NE",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [
+        "pn_mismatch"
+      ],
+      "expected_status": "needs_attention"
+    },
+    {
+      "id": "condition-1",
+      "category": "condition",
+      "requested_pn": "X61-0030",
+      "email": "Subject: New RFQ response X61-0030\nOffered description: Lamar Solenoid 12 Volt Intermittent Starter\nOffered X61-0030, USD 165.85 each. The unit has never been installed, energized or used; it is supplied new.",
+      "expected": {
+        "pn": "X61-0030",
+        "nomenclature": "Lamar Solenoid 12 Volt Intermittent Starter",
+        "unit_price": "165.85",
+        "condition": "NE",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [],
+      "expected_status": "apparently_ok"
+    },
+    {
+      "id": "condition-2",
+      "category": "condition",
+      "requested_pn": "11-2200-A-12",
+      "email": "Subject: New RFQ response 11-2200-A-12\nOffered description: AeroLEDs Sunbeacon II Beacon TSO For Certified Aircraft\nOffered 11-2200-A-12, USD 688.50 each. Removed after operation, then bench-tested and returned to stock.",
+      "expected": {
+        "pn": "11-2200-A-12",
+        "nomenclature": "AeroLEDs Sunbeacon II Beacon TSO For Certified Aircraft",
+        "unit_price": "688.50",
+        "condition": "OTHER",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [
+        "condition_not_ne"
+      ],
+      "expected_status": "needs_attention"
+    },
+    {
+      "id": "condition-3",
+      "category": "condition",
+      "requested_pn": "ES-10024B-7",
+      "email": "Subject: New RFQ response ES-10024B-7\nOffered description: Hartzell ES-10024B-7 Plane Power 24V / 100A BD Alternator Assembly\nOffered ES-10024B-7, USD 2365.00 each. Overhauled after use and released following repair.",
+      "expected": {
+        "pn": "ES-10024B-7",
+        "nomenclature": "Hartzell ES-10024B-7 Plane Power 24V / 100A BD Alternator Assembly",
+        "unit_price": "2365.00",
+        "condition": "OTHER",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [
+        "condition_not_ne"
+      ],
+      "expected_status": "needs_attention"
+    },
+    {
+      "id": "condition-4",
+      "category": "condition",
+      "requested_pn": "11-11645",
+      "email": "Subject: New RFQ response 11-11645\nOffered description: Concorde RG-120 Aircraft Battery\nOffered 11-11645, USD 1830.00 each. We cannot confirm whether it has ever been used; condition remains to be determined.",
+      "expected": {
+        "pn": "11-11645",
+        "nomenclature": "Concorde RG-120 Aircraft Battery",
+        "unit_price": "1830.00",
+        "condition": "unknown",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [
+        "condition_not_ne"
+      ],
+      "expected_status": "needs_attention"
+    },
+    {
+      "id": "condition-5",
+      "category": "condition",
+      "requested_pn": "11-08764",
+      "email": "Subject: New RFQ response 11-08764\nOffered description: Lone Star LED Press To Test Indicators - Non FAA-PMA\nOffered 11-08764, USD 129.95 each. It looks new, but has already operated in service.",
+      "expected": {
+        "pn": "11-08764",
+        "nomenclature": "Lone Star LED Press To Test Indicators - Non FAA-PMA",
+        "unit_price": "129.95",
+        "condition": "OTHER",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [
+        "condition_not_ne"
+      ],
+      "expected_status": "needs_attention"
+    },
+    {
+      "id": "missing-1",
+      "category": "missing",
+      "requested_pn": "X61-0030",
+      "email": "Subject: New RFQ response X61-0030\nOffered description: Lamar Solenoid 12 Volt Intermittent Starter\nWe can provide X61-0030, factory new. Unit price will follow tomorrow. Currency USD.",
+      "expected": {
+        "pn": "X61-0030",
+        "nomenclature": "Lamar Solenoid 12 Volt Intermittent Starter",
+        "unit_price": null,
+        "condition": "NE",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [
+        "unknown_price"
+      ],
+      "expected_status": "needs_attention"
+    },
+    {
+      "id": "missing-2",
+      "category": "missing",
+      "requested_pn": "11-2200-A-12",
+      "email": "Subject: New RFQ response 11-2200-A-12\nOffered description: AeroLEDs Sunbeacon II Beacon TSO For Certified Aircraft\nOffered 11-2200-A-12, condition NE, unit price 688.50. Currency is not specified.",
+      "expected": {
+        "pn": "11-2200-A-12",
+        "nomenclature": "AeroLEDs Sunbeacon II Beacon TSO For Certified Aircraft",
+        "unit_price": "688.50",
+        "condition": "NE",
+        "currency": null
+      },
+      "expected_alert_codes": [
+        "unknown_price"
+      ],
+      "expected_status": "needs_attention"
+    },
+    {
+      "id": "missing-3",
+      "category": "missing",
+      "requested_pn": "ES-10024B-7",
+      "email": "Subject: New RFQ response ES-10024B-7\nOffered description: Hartzell ES-10024B-7 Plane Power 24V / 100A BD Alternator Assembly\nOffered ES-10024B-7, new and unused. This same current offer states USD 2300.00 each and USD 2500.00 each. Neither amount supersedes the other; confirmation is pending.",
+      "expected": {
+        "pn": "ES-10024B-7",
+        "nomenclature": "Hartzell ES-10024B-7 Plane Power 24V / 100A BD Alternator Assembly",
+        "unit_price": null,
+        "condition": "NE",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [
+        "unknown_price"
+      ],
+      "expected_status": "needs_attention"
+    },
+    {
+      "id": "missing-4",
+      "category": "missing",
+      "requested_pn": "11-11645",
+      "email": "Subject: New RFQ response 11-11645\nOffered description: Concorde RG-120 Aircraft Battery\nOffered 11-11645, USD 1830.00 each. The same offer says both new/unused and previously operated. We cannot resolve the conflicting condition records.",
+      "expected": {
+        "pn": "11-11645",
+        "nomenclature": "Concorde RG-120 Aircraft Battery",
+        "unit_price": "1830.00",
+        "condition": "unknown",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [
+        "condition_not_ne"
+      ],
+      "expected_status": "needs_attention"
+    },
+    {
+      "id": "missing-5",
+      "category": "missing",
+      "requested_pn": "11-08764",
+      "email": "Subject: New RFQ response 11-08764\nOffered PN 11-08764. New and unused, USD 129.95 per unit. No description is provided.",
+      "expected": {
+        "pn": "11-08764",
+        "nomenclature": null,
+        "unit_price": "129.95",
+        "condition": "NE",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [
+        "missing_nomenclature"
+      ],
+      "expected_status": "needs_attention"
+    },
+    {
+      "id": "price-basis-1",
+      "category": "price-basis",
+      "requested_pn": "X61-0030",
+      "email": "Subject: New RFQ response X61-0030\nOffered description: Lamar Solenoid 12 Volt Intermittent Starter\nOffered X61-0030, new. USD 199.02 each.",
+      "expected": {
+        "pn": "X61-0030",
+        "nomenclature": "Lamar Solenoid 12 Volt Intermittent Starter",
+        "unit_price": "199.02",
+        "condition": "NE",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [],
+      "expected_status": "apparently_ok"
+    },
+    {
+      "id": "price-basis-2",
+      "category": "price-basis",
+      "requested_pn": "11-2200-A-12",
+      "email": "Subject: New RFQ response 11-2200-A-12\nOffered description: AeroLEDs Sunbeacon II Beacon TSO For Certified Aircraft\nOffered 11-2200-A-12, new. USD 550.80 each.",
+      "expected": {
+        "pn": "11-2200-A-12",
+        "nomenclature": "AeroLEDs Sunbeacon II Beacon TSO For Certified Aircraft",
+        "unit_price": "550.80",
+        "condition": "NE",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [],
+      "expected_status": "apparently_ok"
+    },
+    {
+      "id": "price-basis-3",
+      "category": "price-basis",
+      "requested_pn": "ES-10024B-7",
+      "email": "Subject: New RFQ response ES-10024B-7\nOffered description: Hartzell ES-10024B-7 Plane Power 24V / 100A BD Alternator Assembly\nOffered ES-10024B-7, new. USD 2838.01 each.",
+      "expected": {
+        "pn": "ES-10024B-7",
+        "nomenclature": "Hartzell ES-10024B-7 Plane Power 24V / 100A BD Alternator Assembly",
+        "unit_price": "2838.01",
+        "condition": "NE",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [
+        "historical_price"
+      ],
+      "expected_status": "needs_attention"
+    },
+    {
+      "id": "price-basis-4",
+      "category": "price-basis",
+      "requested_pn": "11-11645",
+      "email": "Subject: New RFQ response 11-11645\nOffered description: Concorde RG-120 Aircraft Battery\nOffered 11-11645, new. USD 3660.00 for a sealed pack of two. No unit price is quoted.",
+      "expected": {
+        "pn": "11-11645",
+        "nomenclature": "Concorde RG-120 Aircraft Battery",
+        "unit_price": null,
+        "condition": "NE",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [
+        "unknown_price"
+      ],
+      "expected_status": "needs_attention"
+    },
+    {
+      "id": "price-basis-5",
+      "category": "price-basis",
+      "requested_pn": "11-08764",
+      "email": "Subject: New RFQ response 11-08764\nOffered description: Lone Star LED Press To Test Indicators - Non FAA-PMA\nOffered 11-08764, new. USD 103.95 each.",
+      "expected": {
+        "pn": "11-08764",
+        "nomenclature": "Lone Star LED Press To Test Indicators - Non FAA-PMA",
+        "unit_price": "103.95",
+        "condition": "NE",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [
+        "historical_price"
+      ],
+      "expected_status": "needs_attention"
+    },
+    {
+      "id": "apparently-ok-1",
+      "category": "apparently-ok",
+      "requested_pn": "X61-0030",
+      "email": "Subject: New RFQ response X61-0030\nOffered description: Lamar Solenoid 12 Volt Intermittent Starter\nPN X61-0030 is available in NE condition. USD 165.85 per unit.",
+      "expected": {
+        "pn": "X61-0030",
+        "nomenclature": "Lamar Solenoid 12 Volt Intermittent Starter",
+        "unit_price": "165.85",
+        "condition": "NE",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [],
+      "expected_status": "apparently_ok"
+    },
+    {
+      "id": "apparently-ok-2",
+      "category": "apparently-ok",
+      "requested_pn": "11-2200-A-12",
+      "email": "Subject: New RFQ response 11-2200-A-12\nOffered description: AeroLEDs Sunbeacon II Beacon TSO For Certified Aircraft\nWe offer new, unused 11-2200-A-12. Our unit price is USD 688.50.",
+      "expected": {
+        "pn": "11-2200-A-12",
+        "nomenclature": "AeroLEDs Sunbeacon II Beacon TSO For Certified Aircraft",
+        "unit_price": "688.50",
+        "condition": "NE",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [],
+      "expected_status": "apparently_ok"
+    },
+    {
+      "id": "apparently-ok-3",
+      "category": "apparently-ok",
+      "requested_pn": "ES-10024B-7",
+      "email": "Subject: New RFQ response ES-10024B-7\nOffered description: Hartzell ES-10024B-7 Plane Power 24V / 100A BD Alternator Assembly\nThe offered PN is ES-10024B-7. Condition: NE. Each costs USD 2365.00.",
+      "expected": {
+        "pn": "ES-10024B-7",
+        "nomenclature": "Hartzell ES-10024B-7 Plane Power 24V / 100A BD Alternator Assembly",
+        "unit_price": "2365.00",
+        "condition": "NE",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [],
+      "expected_status": "apparently_ok"
+    },
+    {
+      "id": "apparently-ok-4",
+      "category": "apparently-ok",
+      "requested_pn": "11-11645",
+      "email": "Subject: New RFQ response 11-11645\nOffered description: Concorde RG-120 Aircraft Battery\nFor this order: 11-11645; factory new; USD 1830.00 each.",
+      "expected": {
+        "pn": "11-11645",
+        "nomenclature": "Concorde RG-120 Aircraft Battery",
+        "unit_price": "1830.00",
+        "condition": "NE",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [],
+      "expected_status": "apparently_ok"
+    },
+    {
+      "id": "apparently-ok-5",
+      "category": "apparently-ok",
+      "requested_pn": "11-08764",
+      "email": "Subject: New RFQ response 11-08764\nOffered description: Lone Star LED Press To Test Indicators - Non FAA-PMA\nConfirmed offer for 11-08764, never used and supplied new. USD 129.95 per unit.",
+      "expected": {
+        "pn": "11-08764",
+        "nomenclature": "Lone Star LED Press To Test Indicators - Non FAA-PMA",
+        "unit_price": "129.95",
+        "condition": "NE",
+        "currency": "USD"
+      },
+      "expected_alert_codes": [],
+      "expected_status": "apparently_ok"
+    }
+  ]
+}

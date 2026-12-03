@@ -1,0 +1,10 @@
+{
+  "checked_on": "2026-12-03",
+  "units": "USD per 1M tokens, standard text API rates",
+  "sources": ["https://developers.openai.com/api/docs/models/gpt-4.1-mini", "https://developers.openai.com/api/docs/models/gpt-5.4-mini"],
+  "models": {
+    "gpt-4.1-mini": {"input": 0.40, "cached_input": 0.10, "output": 1.60},
+    "gpt-5.4-mini": {"input": 0.75, "cached_input": 0.075, "output": 4.50},
+    "parser": {"input": 0, "cached_input": 0, "output": 0}
+  }
+}

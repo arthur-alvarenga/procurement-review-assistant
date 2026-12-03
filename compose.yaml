@@ -1,0 +1,52 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      LLM_MODE: ${LLM_MODE:-fixture}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4.1-mini}
+      MARKET_MODE: ${MARKET_MODE:-mcp}
+      POLICY_MODE: ${POLICY_MODE:-local}
+      MCP_URL: http://policy-mcp:8001/mcp
+      DATABASE_PATH: /app/data/analyses.db
+    depends_on:
+      policy-mcp:
+        condition: service_healthy
+    volumes:
+      - analyses:/app/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+  ui:
+    build:
+      context: .
+      dockerfile: Dockerfile.ui
+    ports:
+      - "127.0.0.1:8501:8501"
+    environment:
+      API_URL: http://api:8000
+    depends_on:
+      api:
+        condition: service_healthy
+  policy-mcp:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    command: ["python", "-m", "procurement.mcp_server"]
+    environment:
+      MCP_HOST: 0.0.0.0
+    expose:
+      - "8001"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import socket; socket.create_connection(('127.0.0.1', 8001), timeout=2).close()"]
+      interval: 3s
+      timeout: 3s
+      retries: 15
+volumes:
+  analyses:

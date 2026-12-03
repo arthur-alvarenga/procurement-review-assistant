@@ -1,0 +1,212 @@
+[
+  {
+    "id": "part-1",
+    "history": {
+      "pn": "X61-0030",
+      "nomenclature": "Lamar Solenoid 12 Volt Intermittent Starter",
+      "unit_price": "165.85",
+      "condition": "NE",
+      "last_purchase_date": "2025-01-15",
+      "currency": "USD"
+    },
+    "email": "Subject: RE: RFQ \u2014 X61-0030\nHello buyer,\nLamar Solenoid 12 Volt Intermittent Starter\nRegarding X61-0030, we cannot repeat the USD 165.85 you paid last year. Our current offer is USD 265.36 each, supplied new and unused.\nRegards, Fictional Demo Supplier",
+    "extraction": {
+      "pn": "X61-0030",
+      "nomenclature": "Lamar Solenoid 12 Volt Intermittent Starter",
+      "unit_price": "265.36",
+      "condition": "NE",
+      "currency": "USD",
+      "evidence": [
+        {
+          "field": "pn",
+          "excerpt": "Regarding X61-0030"
+        },
+        {
+          "field": "nomenclature",
+          "excerpt": "Lamar Solenoid 12 Volt Intermittent Starter"
+        },
+        {
+          "field": "unit_price",
+          "excerpt": "Our current offer is USD 265.36 each"
+        },
+        {
+          "field": "condition",
+          "excerpt": "supplied new and unused"
+        },
+        {
+          "field": "currency",
+          "excerpt": "Our current offer is USD 265.36 each"
+        }
+      ]
+    },
+    "expected_status": "needs_attention"
+  },
+  {
+    "id": "part-2",
+    "history": {
+      "pn": "11-2200-A-12",
+      "nomenclature": "AeroLEDs Sunbeacon II Beacon TSO For Certified Aircraft",
+      "unit_price": "688.50",
+      "condition": "NE",
+      "last_purchase_date": "2025-02-15",
+      "currency": "USD"
+    },
+    "email": "Subject: RFQ reply for 11-2200-A-12\nHello buyer,\nOffered PN: 11-2200-A-12.\nAeroLEDs Sunbeacon II Beacon TSO For Certified Aircraft\nUSD 688.50 each, net.\nThis beacon was previously operated, then serviced and bench tested; it is not new.\nRegards, Fictional Demo Supplier",
+    "extraction": {
+      "pn": "11-2200-A-12",
+      "nomenclature": "AeroLEDs Sunbeacon II Beacon TSO For Certified Aircraft",
+      "unit_price": "688.50",
+      "condition": "OTHER",
+      "currency": "USD",
+      "evidence": [
+        {
+          "field": "pn",
+          "excerpt": "Offered PN: 11-2200-A-12."
+        },
+        {
+          "field": "nomenclature",
+          "excerpt": "AeroLEDs Sunbeacon II Beacon TSO For Certified Aircraft"
+        },
+        {
+          "field": "unit_price",
+          "excerpt": "USD 688.50 each, net."
+        },
+        {
+          "field": "condition",
+          "excerpt": "This beacon was previously operated, then serviced and bench tested; it is not new."
+        },
+        {
+          "field": "currency",
+          "excerpt": "USD 688.50 each, net."
+        }
+      ]
+    },
+    "expected_status": "needs_attention"
+  },
+  {
+    "id": "part-3",
+    "history": {
+      "pn": "ES-10024B-7",
+      "nomenclature": "Hartzell ES-10024B-7 Plane Power 24V / 100A BD Alternator Assembly",
+      "unit_price": "2365.00",
+      "condition": "NE",
+      "last_purchase_date": "2025-03-15",
+      "currency": "USD"
+    },
+    "email": "Subject: RE: RFQ \u2014 ES-10024B-7\nHello buyer,\nHartzell ES-10024B-7 Plane Power 24V / 100A BD Alternator Assembly\nThe requested unit is currently unavailable. We can offer DEMO-ALT-10024 instead, factory new, at USD 2,365.00 each. Please confirm whether you will accept the substitution before we proceed.\nRegards, Fictional Demo Supplier",
+    "extraction": {
+      "pn": "DEMO-ALT-10024",
+      "nomenclature": "Hartzell ES-10024B-7 Plane Power 24V / 100A BD Alternator Assembly",
+      "unit_price": "2365.00",
+      "condition": "NE",
+      "currency": "USD",
+      "evidence": [
+        {
+          "field": "pn",
+          "excerpt": "We can offer DEMO-ALT-10024 instead"
+        },
+        {
+          "field": "nomenclature",
+          "excerpt": "Hartzell ES-10024B-7 Plane Power 24V / 100A BD Alternator Assembly"
+        },
+        {
+          "field": "unit_price",
+          "excerpt": "USD 2,365.00 each"
+        },
+        {
+          "field": "currency",
+          "excerpt": "USD 2,365.00 each"
+        },
+        {
+          "field": "condition",
+          "excerpt": "factory new"
+        }
+      ]
+    },
+    "expected_status": "needs_attention"
+  },
+  {
+    "id": "part-4",
+    "history": {
+      "pn": "11-11645",
+      "nomenclature": "Concorde RG-120 Aircraft Battery",
+      "unit_price": "1830.00",
+      "condition": "NE",
+      "last_purchase_date": "2025-04-15",
+      "currency": "USD"
+    },
+    "email": "Subject: RFQ reply for 11-11645\nHello buyer,\nOffered PN: 11-11645.\nConcorde RG-120 Aircraft Battery\nUnit price: USD 1830.00.\nCondition: NE (new).\nRegards, Fictional Demo Supplier",
+    "extraction": {
+      "pn": "11-11645",
+      "nomenclature": "Concorde RG-120 Aircraft Battery",
+      "unit_price": "1830.00",
+      "condition": "NE",
+      "currency": "USD",
+      "evidence": [
+        {
+          "field": "pn",
+          "excerpt": "Offered PN: 11-11645."
+        },
+        {
+          "field": "nomenclature",
+          "excerpt": "Concorde RG-120 Aircraft Battery"
+        },
+        {
+          "field": "unit_price",
+          "excerpt": "Unit price: USD 1830.00."
+        },
+        {
+          "field": "condition",
+          "excerpt": "Condition: NE (new)."
+        },
+        {
+          "field": "currency",
+          "excerpt": "Unit price: USD 1830.00."
+        }
+      ]
+    },
+    "expected_status": "apparently_ok"
+  },
+  {
+    "id": "part-5",
+    "history": {
+      "pn": "11-08764",
+      "nomenclature": "Lone Star LED Press To Test Indicators - Non FAA-PMA",
+      "unit_price": "129.95",
+      "condition": "NE",
+      "last_purchase_date": "2025-05-15",
+      "currency": "USD"
+    },
+    "email": "Subject: RFQ reply for 11-08764\nHello buyer,\nOffered PN: 11-08764.\nLone Star LED Press To Test Indicators - Non FAA-PMA\nUnit price: USD 129.95.\nCondition: NE (new).\nRegards, Fictional Demo Supplier",
+    "extraction": {
+      "pn": "11-08764",
+      "nomenclature": "Lone Star LED Press To Test Indicators - Non FAA-PMA",
+      "unit_price": "129.95",
+      "condition": "NE",
+      "currency": "USD",
+      "evidence": [
+        {
+          "field": "pn",
+          "excerpt": "Offered PN: 11-08764."
+        },
+        {
+          "field": "nomenclature",
+          "excerpt": "Lone Star LED Press To Test Indicators - Non FAA-PMA"
+        },
+        {
+          "field": "unit_price",
+          "excerpt": "Unit price: USD 129.95."
+        },
+        {
+          "field": "condition",
+          "excerpt": "Condition: NE (new)."
+        },
+        {
+          "field": "currency",
+          "excerpt": "Unit price: USD 129.95."
+        }
+      ]
+    },
+    "expected_status": "apparently_ok"
+  }
+]

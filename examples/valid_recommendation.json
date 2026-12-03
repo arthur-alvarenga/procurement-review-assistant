@@ -1,0 +1,201 @@
+{
+  "name": "Valid recommendation",
+  "request": {
+    "item": "USB keyboard",
+    "quantity": 10,
+    "unit": "unit",
+    "max_delivery_days": 7,
+    "quotes": [
+      {
+        "supplier": "Supplier A",
+        "text": "Quotation from Supplier A\nCurrency: USD.\nPriced per unit.\nAll 10 units are available for this order.\nUnit price: USD 90.00.\nFreight is included.\nAll taxes are included in the unit price.\nFull delivery within 10 calendar days.\n50% upon order, balance upon delivery.\nThe order will arrive in one complete shipment; no partial deliveries."
+      },
+      {
+        "supplier": "Supplier B",
+        "text": "Quotation from Supplier B\nCurrency: USD.\nPriced per unit.\nAll 10 units are available for this order.\nEach unit is offered at USD 100.00.\nFreight costs an additional USD 30.00 for the entire order.\nAll taxes are included in the unit price.\nWe commit to completing delivery in 5 calendar days.\nInvoice payable within 30 days following receipt.\nThe order will arrive in one complete shipment; no partial deliveries."
+      },
+      {
+        "supplier": "Supplier C",
+        "text": "Quotation from Supplier C\nCurrency: USD.\nPriced per unit.\nWe can supply the requested quantity of 10 units.\nUnit price: USD 98.00.\nFreight costs an additional USD 80.00 for the entire order.\nAll taxes are included in the unit price.\nFull delivery within 7 calendar days.\nPayment on delivery.\nSingle shipment covering the entire order."
+      }
+    ]
+  },
+  "extractions": {
+    "Supplier A": {
+      "currency": "USD",
+      "unit": "unit",
+      "quantity_available": 10,
+      "unit_price": "90.00",
+      "freight_amount": null,
+      "additional_tax_amount": null,
+      "freight_included": true,
+      "taxes_included": true,
+      "delivery_days": 10,
+      "payment_terms": "advance",
+      "partial_delivery": false,
+      "conditions": [],
+      "issues": [],
+      "evidence": [
+        {
+          "field": "currency",
+          "excerpt": "Currency: USD."
+        },
+        {
+          "field": "unit",
+          "excerpt": "Priced per unit."
+        },
+        {
+          "field": "quantity_available",
+          "excerpt": "All 10 units are available for this order."
+        },
+        {
+          "field": "unit_price",
+          "excerpt": "Unit price: USD 90.00."
+        },
+        {
+          "field": "freight_included",
+          "excerpt": "Freight is included."
+        },
+        {
+          "field": "taxes_included",
+          "excerpt": "All taxes are included in the unit price."
+        },
+        {
+          "field": "delivery_days",
+          "excerpt": "Full delivery within 10 calendar days."
+        },
+        {
+          "field": "payment_terms",
+          "excerpt": "50% upon order, balance upon delivery."
+        },
+        {
+          "field": "partial_delivery",
+          "excerpt": "The order will arrive in one complete shipment; no partial deliveries."
+        }
+      ]
+    },
+    "Supplier B": {
+      "currency": "USD",
+      "unit": "unit",
+      "quantity_available": 10,
+      "unit_price": "100.00",
+      "freight_amount": "30.00",
+      "additional_tax_amount": null,
+      "freight_included": false,
+      "taxes_included": true,
+      "delivery_days": 5,
+      "payment_terms": "net_terms",
+      "partial_delivery": false,
+      "conditions": [],
+      "issues": [],
+      "evidence": [
+        {
+          "field": "currency",
+          "excerpt": "Currency: USD."
+        },
+        {
+          "field": "unit",
+          "excerpt": "Priced per unit."
+        },
+        {
+          "field": "quantity_available",
+          "excerpt": "All 10 units are available for this order."
+        },
+        {
+          "field": "unit_price",
+          "excerpt": "Each unit is offered at USD 100.00."
+        },
+        {
+          "field": "freight_included",
+          "excerpt": "Freight costs an additional USD 30.00 for the entire order."
+        },
+        {
+          "field": "taxes_included",
+          "excerpt": "All taxes are included in the unit price."
+        },
+        {
+          "field": "delivery_days",
+          "excerpt": "We commit to completing delivery in 5 calendar days."
+        },
+        {
+          "field": "payment_terms",
+          "excerpt": "Invoice payable within 30 days following receipt."
+        },
+        {
+          "field": "partial_delivery",
+          "excerpt": "The order will arrive in one complete shipment; no partial deliveries."
+        },
+        {
+          "field": "freight_amount",
+          "excerpt": "Freight costs an additional USD 30.00 for the entire order."
+        }
+      ]
+    },
+    "Supplier C": {
+      "currency": "USD",
+      "unit": "unit",
+      "quantity_available": 10,
+      "unit_price": "98.00",
+      "freight_amount": "80.00",
+      "additional_tax_amount": null,
+      "freight_included": false,
+      "taxes_included": true,
+      "delivery_days": 7,
+      "payment_terms": "on_delivery",
+      "partial_delivery": false,
+      "conditions": [],
+      "issues": [],
+      "evidence": [
+        {
+          "field": "currency",
+          "excerpt": "Currency: USD."
+        },
+        {
+          "field": "unit",
+          "excerpt": "Priced per unit."
+        },
+        {
+          "field": "quantity_available",
+          "excerpt": "We can supply the requested quantity of 10 units."
+        },
+        {
+          "field": "unit_price",
+          "excerpt": "Unit price: USD 98.00."
+        },
+        {
+          "field": "freight_included",
+          "excerpt": "Freight costs an additional USD 80.00 for the entire order."
+        },
+        {
+          "field": "taxes_included",
+          "excerpt": "All taxes are included in the unit price."
+        },
+        {
+          "field": "delivery_days",
+          "excerpt": "Full delivery within 7 calendar days."
+        },
+        {
+          "field": "payment_terms",
+          "excerpt": "Payment on delivery."
+        },
+        {
+          "field": "partial_delivery",
+          "excerpt": "Single shipment covering the entire order."
+        },
+        {
+          "field": "freight_amount",
+          "excerpt": "Freight costs an additional USD 80.00 for the entire order."
+        }
+      ]
+    }
+  },
+  "expected": {
+    "status": "recommended",
+    "recommended_supplier": "Supplier B",
+    "totals": {
+      "Supplier A": "900.00",
+      "Supplier B": "1030.00",
+      "Supplier C": "1060.00"
+    }
+  }
+}

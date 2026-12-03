@@ -1,0 +1,47 @@
+[
+  {
+    "pn": "X61-0030",
+    "currency": "USD",
+    "condition": "NE",
+    "unit_price": "180.00",
+    "as_of": "2026-12-03T09:00:00-03:00",
+    "simulated": true,
+    "source": "fictional-market-json"
+  },
+  {
+    "pn": "11-2200-A-12",
+    "currency": "USD",
+    "condition": "NE",
+    "unit_price": "700.00",
+    "as_of": "2026-12-03T09:00:00-03:00",
+    "simulated": true,
+    "source": "fictional-market-json"
+  },
+  {
+    "pn": "ES-10024B-7",
+    "currency": "USD",
+    "condition": "NE",
+    "unit_price": "2400.00",
+    "as_of": "2026-12-03T09:00:00-03:00",
+    "simulated": true,
+    "source": "fictional-market-json"
+  },
+  {
+    "pn": "11-11645",
+    "currency": "USD",
+    "condition": "NE",
+    "unit_price": "1850.00",
+    "as_of": "2026-12-03T09:00:00-03:00",
+    "simulated": true,
+    "source": "fictional-market-json"
+  },
+  {
+    "pn": "11-08764",
+    "currency": "USD",
+    "condition": "NE",
+    "unit_price": "130.00",
+    "as_of": "2026-12-03T09:00:00-03:00",
+    "simulated": true,
+    "source": "fictional-market-json"
+  }
+]

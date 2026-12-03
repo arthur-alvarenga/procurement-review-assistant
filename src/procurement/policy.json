@@ -1,0 +1,6 @@
+{
+  "version": "demo-2.0",
+  "currency": "USD",
+  "advance_payment_allowed": false,
+  "partial_delivery_allowed": false
+}
